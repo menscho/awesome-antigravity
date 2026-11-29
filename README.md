@@ -118,6 +118,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [zzet/gortex](https://github.com/zzet/gortex) - Code-intelligence engine over CLI, MCP and API for 257 languages and several repositories at once.
 - [jaon13/code-xray](https://github.com/jaon13/code-xray) - Local symbol index, clone detector and MCP server for C#, XAML, Rust, TypeScript, JavaScript, Svelte and Python.
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Lets the agent batch searches, outline symbols, edit several files and run checks in one step, so a task takes fewer turns and tokens (`CLI` `IDE`).
+- [menscho/agy-tokensaver](https://github.com/menscho/agy-tokensaver) - Zero-dependency Python plugin that cuts Antigravity token spend with cache-aware Auto-Handoff, Gemini 4 cache protection, read/duplicate guards, 5 batched MCP tools, and a sidebar HUD (`CLI` `IDE`).
 
 ## Quota and usage monitors
 
